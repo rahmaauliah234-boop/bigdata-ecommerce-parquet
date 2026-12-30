@@ -1,0 +1,10 @@
+query,format,median_detik,semua_percobaan
+Hitung baris,CSV,256.69,"[256.69, 262.32, 252.91]"
+Hitung baris,Parquet flat,1.03,"[2.09, 1.03, 0.8]"
+Hitung baris,Parquet partisi,2.58,"[2.58, 2.99, 1.97]"
+Agregasi per event,CSV,264.89,"[264.56, 264.89, 265.38]"
+Agregasi per event,Parquet flat,13.14,"[15.2, 13.14, 13.12]"
+Agregasi per event,Parquet partisi,14.11,"[15.23, 13.9, 14.11]"
+Filter 1 tanggal,CSV,374.09,"[375.98, 373.94, 374.09]"
+Filter 1 tanggal,Parquet flat,1.47,"[4.35, 1.47, 1.27]"
+Filter 1 tanggal,Parquet partisi,1.57,"[1.96, 1.57, 1.45]"
